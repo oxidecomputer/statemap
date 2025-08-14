@@ -2243,7 +2243,7 @@ mod tests {
     }
 
     fn statemap_ingest(statemap: &mut Statemap, raw: &str)
-        -> Result<(), Box<Error>>
+        -> Result<(), Box<dyn Error>>
     {
         let mut path = env::temp_dir();
         path.push(format!("statemap.test.{}.{:p}", process::id(), statemap));
